@@ -8,7 +8,7 @@ import Contact from "@/components/sections/Contact";
 
 export default function Home() {
   return (
-    <main className="pt-17 h-min-screen">
+    <main className="pt-17 h-min-screen w-full">
       <Hero />
       <FeaturedProjects />
       <Experience />

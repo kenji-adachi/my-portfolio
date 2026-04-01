@@ -26,9 +26,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-theme="dark" className="scroll-auto">
+    <html
+      lang="en"
+      data-theme="dark"
+      className="scroll-smooth w-screen overflow-x-hidden"
+    >
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-bg-light text-bg-dark dark:bg-bg-dark dark:text-bg-light transition-colors duration-300`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-bg-light text-bg-dark dark:bg-bg-dark dark:text-bg-light transition-colors duration-500 w-screen overflow-x-hidden m-0 p-0`}
       >
         <ThemeProvider>
           <Navbar />

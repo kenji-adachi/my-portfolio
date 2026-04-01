@@ -6,12 +6,26 @@ export interface SkillsData {
 
 export const skills: SkillsData = {
   languages: [
-    "JavaScript",
-    "TypeScript",
-    "Python",
     "HTML",
     "CSS",
+    "Typescript",
+    "Javascript",
+    "Python",
+    "C/C++",
+    "GDscript",
+    "SQL",
   ],
-  tools: ["Git", "Docker", "VS Code", "Figma"],
-  frameworks: ["React", "Next.js", "Tailwind CSS", "Express"],
+  tools: [
+    "Git",
+    "VS Code",
+    "Godot",
+    "Vercel",
+    "SSMS",
+    "PostgreSQL",
+    "Aesprite",
+    "Audacity",
+    "Davinci Resolve",
+    "OBS Studio",
+  ],
+  frameworks: ["React", "Next.js", "Tailwind CSS", "Bootstrap"],
 };

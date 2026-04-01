@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <section
       id="Contact"
-      className="py-16 px-4 bg-bgLight-100 dark:bg-bgDark-900"
+      className="py-16 px-4 bg-bgLight-100 dark:bg-bgDark-800"
     >
       <h2 className="text-3xl font-bold text-center mb-6">Let's Connect</h2>
       <p className="text-center mb-4 text-lg text-gray-700 dark:text-gray-300">
@@ -13,7 +13,7 @@ export default function Contact() {
       </p>
       <div className="flex justify-center gap-6">
         <a
-          href="https://www.linkedin.com/in/your-profile"
+          href="https://www.linkedin.com/in/kenjiada/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-600 dark:text-blue-400 hover:underline"
@@ -21,7 +21,7 @@ export default function Contact() {
           LinkedIn
         </a>
         <a
-          href="https://github.com/your-username"
+          href="https://github.com/kenji-adachi"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-800 dark:text-gray-200 hover:underline"
@@ -29,7 +29,7 @@ export default function Contact() {
           GitHub
         </a>
         <a
-          href="mailto:your.email@example.com"
+          href="mailto:kenjiadachi.dev@gmail.com"
           className="text-green-600 dark:text-green-400 hover:underline"
         >
           Email

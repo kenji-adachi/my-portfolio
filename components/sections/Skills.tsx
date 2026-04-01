@@ -6,12 +6,12 @@ export default function Skills() {
   return (
     <section
       id="Skills"
-      className="py-16 px-4 bg-bgLight-50 dark:bg-bgDark-800"
+      className="py-16 px-4 bg-bgLight-100 dark:bg-bgDark-800"
     >
       <h2 className="text-3xl font-bold text-center mb-8">Skills</h2>
-      <div className="max-w-3xl mx-auto space-y-8">
+      <div className="sm:flex max-w-5xl mx-auto space-y-8 gap-30 justify-items-center">
         {Object.entries(skills).map(([category, items]) => (
-          <div key={category}>
+          <div key={category} className="flex-1">
             <h3 className="text-xl font-semibold capitalize mb-4">
               {category}
             </h3>
@@ -19,7 +19,7 @@ export default function Skills() {
               {(items as string[]).map((item) => (
                 <span
                   key={item}
-                  className="inline-block px-3 py-1 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 rounded-full text-sm"
+                  className="inline-block px-3 py-1 bg-bgLight-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 rounded-full text-sm"
                 >
                   {item}
                 </span>
