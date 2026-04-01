@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --lightTheme: #dcd0b7;
+  --darkTheme: #111827;
+  --specialText: #3decb2;
+  --redTheme: #910000;
+
+  --bgLightest: #fff2d5;
+  --bgLight: #e7dbc0;
+  --bgLightDarker: #c2b7a0;
+  --bgLightDarkest: #a79d88;
+  --bgDarkBrightest: #324053;
+  --bgDark: #1f2937;
+  --bgDarkest: #111827;
+  --blueHuesLight: #2563eb;
+  --blueHuesDark: #1d4ed8;
+  --accentYellow: #fde047;
+  --accentPink: #ec4899;
+  --accentPurple: #8b5cf6;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  /* theme colors */
+  --color-bg-light: var(--lightTheme);
+  --color-bg-dark: var(--darkTheme);
+  --color-highlight: var(--specialText);
+  --color-redTheme: var(--redTheme);
+
+  /* semantic palette colors */
+  --color-bgLight-50: var(--bgLightest);
+  --color-bgLight-100: var(--bgLight);
+  --color-bgLight-200: var(--bgLightDarker);
+  --color-bgLight-300: var(--bgLightDarkest);
+  --color-bgDark-700: var(--bgDarkBrightest);
+  --color-bgDark-800: var(--bgDark);
+  --color-bgDark-900: var(--bgDarkest);
+  --color-blueHues-600: var(--blueHuesLight);
+  --color-blueHues-700: var(--blueHuesDark);
+  --color-accentYellow: var(--accentYellow);
+  --color-accentPink: var(--accentPink);
+  --color-accentPurple: var(--accentPurple);
+
+  /* Fonts */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
-  background: var(--background);
-  color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
