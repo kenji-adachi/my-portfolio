@@ -13,10 +13,11 @@ export default function Hero() {
         Hey, I'm <span className="text-highlight">Kenji</span>
       </h1>
       <p className="text-lg sm:text-xl max-w-2xl">
-        🌐Web developer, 🎮Game developer, and 🎥Content creator.
+        🌐Software developer, 🎮Game developer, and 🎥Content creator.
       </p>
       <p className="text-lg sm:text-xl max-w-2xl mb-8">
-        I love to create and design new things, check out my journey below!
+        I love to create, problem solve, and think outside the box. <br />
+        Check out my journey below!
       </p>
       {/* <div className="absolute bottom-0 right-1/8">
         <Image

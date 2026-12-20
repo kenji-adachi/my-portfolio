@@ -1,6 +1,7 @@
 "use client";
 
 import { skills } from "@/data/skills";
+import SectionHeading from "@/components/ui/SectionHeading";
 
 export default function Skills() {
   return (
@@ -8,7 +9,7 @@ export default function Skills() {
       id="Skills"
       className="py-16 px-4 bg-bgLight-100 dark:bg-bgDark-800"
     >
-      <h2 className="text-3xl font-bold text-center mb-8">Skills</h2>
+      <SectionHeading>Skills</SectionHeading>
       <div className="sm:flex max-w-5xl mx-auto space-y-8 gap-30 justify-items-center">
         {Object.entries(skills).map(([category, items]) => (
           <div key={category} className="flex-1">

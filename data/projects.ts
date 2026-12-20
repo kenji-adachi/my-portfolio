@@ -13,15 +13,14 @@ export const projects: Project[] = [
     summary: "A visual programming web application using node-based logic.",
     description:
       "An interactive system where users create programs using draggable nodes representing programming constructs. These nodes connect to form executable 'magic circles' that produce outputs based on user-defined inputs.",
-    href: "/projects/magic-code",
-    featured: true,
+    href: "https://github.com/kenji-adachi/Magic-Code",
   },
   {
-    title: "Game 2 of 20 - Breakout",
+    title: "Orb Samurai",
     summary: "A fantasy reimagining of Breakout with combat mechanics.",
     description:
-      "A samurai-themed reinterpretation of Breakout where players deflect a magic orb to defeat enemies with unique behaviors, including speed changes, projectiles, and multi-hit shields. Features progression and a boss fight.",
-    href: "/projects/breakout",
+      "Orb Samurai is a Breakout-inspired arcade action game. You play a samurai raiding a castle full of knights. Instead of just bouncing the orb back, you deflect it toward your crosshair, so every catch is also an aim. Move to catch it, aim to hit the enemies.",
+    href: "https://github.com/kenji-adachi/orb-samurai",
     featured: true,
   },
   {
@@ -29,7 +28,7 @@ export const projects: Project[] = [
     summary: "Water simulation software developed with a real client.",
     description:
       "Enhanced an existing water flow simulation system by improving usability and refining file input/output processes. Worked closely with a client and team to meet requirements and deliver updates.",
-    href: "/projects/pipesim",
+    href: "",
   },
   {
     title: "Capybara Flight Search Engine",
@@ -37,14 +36,14 @@ export const projects: Project[] = [
       "A flight search engine using graph algorithms and large datasets.",
     description:
       "Built a flight search application using MongoDB and graph traversal algorithms like DFS to generate and recommend flight paths between airports.",
-    href: "/projects/flight-search",
+    href: "https://github.com/kenji-adachi/cpts415_flightSearchEngine_Project",
   },
   {
     title: "EMC2 Creations Website",
     summary: "A custom small business website with Square integration.",
     description:
       "Developed a responsive website to showcase products and integrate with Square for payments, focusing on user experience and real-world freelance development.",
-    href: "/projects/emc2-website",
+    href: "https://www.emc2creations.com",
     featured: true,
   },
   {
@@ -66,7 +65,7 @@ export const projects: Project[] = [
     summary: "A machine learning model for classifying banana ripeness.",
     description:
       "Trained an image classification model achieving ~90% accuracy to determine banana ripeness and integrated it into an application.",
-    href: "/projects/banana-ai",
+    href: "https://github.com/BobbyT432/BananAI",
   },
   {
     title: "Prisoner of Time",
@@ -80,7 +79,7 @@ export const projects: Project[] = [
     summary: "A recreation of Pong with custom visuals and mechanics.",
     description:
       "Rebuilt the classic Pong game with custom UI, sound, and gameplay improvements while exploring physics and vector-based movement systems.",
-    href: "/projects/pong",
+    href: "https://github.com/kenji-adachi/Pong-Remake-Game-1",
   },
   {
     title: "Node Graph Sketch Pad",
@@ -88,5 +87,13 @@ export const projects: Project[] = [
     description:
       "A tool for creating and manipulating node graphs with features like edge connections, node movement, and real-time graph data display.",
     href: "/projects/node-graph",
+  },
+  {
+    title: "Desk Weather Station",
+    summary: "A desktop temperature and humidity monitoring device.",
+    description:
+      "Learning embedded system basics using an ESP32 and a sensor to gather temperature and humidity of a room and display it.",
+    href: "https://github.com/kenji-adachi/desk-weather-station",
+    featured: true,
   },
 ];

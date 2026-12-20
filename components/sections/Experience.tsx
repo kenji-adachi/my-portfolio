@@ -1,6 +1,7 @@
 "use client";
 
 import { experiences } from "@/data/experience";
+import SectionHeading from "@/components/ui/SectionHeading";
 
 export default function Experience() {
   return (
@@ -8,7 +9,7 @@ export default function Experience() {
       id="Experience"
       className="py-16 px-4 bg-bgLight-100 dark:bg-bgDark-800"
     >
-      <h2 className="text-3xl font-bold text-center mb-6">Experience</h2>
+      <SectionHeading>Experience</SectionHeading>
       <div className="relative max-w-xl mx-auto">
         {/* vertical timeline line */}
         <div className="absolute left-4 top-0 bottom-0 border-l-2 border-dashed border-bgDark-800 dark:border-gray-700" />

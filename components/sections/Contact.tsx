@@ -1,12 +1,14 @@
 "use client";
 
+import SectionHeading from "@/components/ui/SectionHeading";
+
 export default function Contact() {
   return (
     <section
       id="Contact"
       className="py-16 px-4 bg-bgLight-100 dark:bg-bgDark-800"
     >
-      <h2 className="text-3xl font-bold text-center mb-6">Let's Connect</h2>
+      <SectionHeading>Let's Connect</SectionHeading>
       <p className="text-center mb-4 text-lg text-gray-700 dark:text-gray-300">
         I'm always open to new opportunities and collaborations. Feel free to
         reach out through any of the links below.

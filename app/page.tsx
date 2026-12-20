@@ -1,5 +1,6 @@
 import Hero from "@/components/sections/Hero";
 import FeaturedProjects from "@/components/sections/FeaturedProjects";
+import WIWO from "@/components/sections/WIWO";
 import Experience from "@/components/sections/Experience";
 import Projects from "@/components/sections/Projects";
 import Skills from "@/components/sections/Skills";
@@ -11,6 +12,7 @@ export default function Home() {
     <main className="pt-17 h-min-screen w-full">
       <Hero />
       <FeaturedProjects />
+      <WIWO />
       <Experience />
       <Projects />
       <Skills />
