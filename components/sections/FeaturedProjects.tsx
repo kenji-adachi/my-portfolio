@@ -1,6 +1,6 @@
 "use client";
 
-import ProjectCard from "@/components/projects/projectCard";
+import ProjectGrid from "@/components/projects/projectGrid";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { projects } from "@/data/projects";
 
@@ -14,11 +14,7 @@ export default function FeaturedProjects() {
       className="bg-bgLight-100 px-4 py-16 dark:bg-bgDark-800"
     >
       <SectionHeading>Featured Projects</SectionHeading>
-      <div className="flex flex-wrap justify-center gap-8">
-        {featured.map((proj) => (
-          <ProjectCard key={proj.title} {...proj} />
-        ))}
-      </div>
+      <ProjectGrid projects={featured} />
     </section>
   );
 }

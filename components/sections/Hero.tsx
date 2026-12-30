@@ -30,7 +30,7 @@ export default function Hero() {
       <div className="flex flex-col sm:flex-row gap-4">
         <a
           href="/public/documents/KenjiAdachi_SoftwareEngineerResume.pdf"
-          download={"KenjiAdachi_SoftwareEngineerResume.pdf"}
+          download={"KenjiAdachi_SoftwareEngineer_Resume.pdf"}
           className="px-6 py-3 bg-white text-blueHues-600 font-semibold rounded-lg shadow-md hover:shadow-2xl transition"
         >
           Download Resume

@@ -7,6 +7,12 @@ export interface ExperienceEntry {
 
 export const experiences: ExperienceEntry[] = [
   {
+    title: "Game Developer",
+    timeframe: "Mar 2025 - Present",
+    description:
+      "Developing games using the Godot game engine. Following a 20 game challenge and also exploring some of my many game ideas. Check my itch.io for my released games!",
+  },
+  {
     title: "Freelance Web Developer",
     timeframe: "Mar 2025 - Present",
     description:

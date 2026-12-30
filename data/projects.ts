@@ -14,6 +14,7 @@ export const projects: Project[] = [
     description:
       "An interactive system where users create programs using draggable nodes representing programming constructs. These nodes connect to form executable 'magic circles' that produce outputs based on user-defined inputs.",
     href: "https://github.com/kenji-adachi/Magic-Code",
+    imageSrc: "/images/projects/magicCircleTempAICover.png",
   },
   {
     title: "Orb Samurai",
@@ -22,6 +23,7 @@ export const projects: Project[] = [
       "Orb Samurai is a Breakout-inspired arcade action game. You play a samurai raiding a castle full of knights. Instead of just bouncing the orb back, you deflect it toward your crosshair, so every catch is also an aim. Move to catch it, aim to hit the enemies.",
     href: "https://github.com/kenji-adachi/orb-samurai",
     featured: true,
+    imageSrc: "/images/projects/OrbSamurai.png",
   },
   {
     title: "Pipesim Pythons",
@@ -29,6 +31,7 @@ export const projects: Project[] = [
     description:
       "Enhanced an existing water flow simulation system by improving usability and refining file input/output processes. Worked closely with a client and team to meet requirements and deliver updates.",
     href: "",
+    imageSrc: "/images/projects/pipesimPythons.png",
   },
   {
     title: "Capybara Flight Search Engine",
@@ -37,6 +40,7 @@ export const projects: Project[] = [
     description:
       "Built a flight search application using MongoDB and graph traversal algorithms like DFS to generate and recommend flight paths between airports.",
     href: "https://github.com/kenji-adachi/cpts415_flightSearchEngine_Project",
+    imageSrc: "/images/projects/flightSearchEngine.png",
   },
   {
     title: "EMC2 Creations Website",
@@ -45,6 +49,7 @@ export const projects: Project[] = [
       "Developed a responsive website to showcase products and integrate with Square for payments, focusing on user experience and real-world freelance development.",
     href: "https://www.emc2creations.com",
     featured: true,
+    imageSrc: "/images/projects/emc2Creations.png",
   },
   {
     title: "All New Things (ANT)",
@@ -52,6 +57,7 @@ export const projects: Project[] = [
     description:
       "Built during a 24-hour hackathon, this app allows users to create and join groups centered around daily and weekly challenges.",
     href: "/projects/ant",
+    imageSrc: "/images/projects/antWeb.png",
   },
   {
     title: "Linux File System",
@@ -59,6 +65,7 @@ export const projects: Project[] = [
     description:
       "Developed a file system with user permissions in a Linux environment, gaining experience with system-level programming and OS concepts.",
     href: "/projects/linux-file-system",
+    imageSrc: "/images/projects/linuxfilesystemproj.png",
   },
   {
     title: "Banana AI",
@@ -66,6 +73,7 @@ export const projects: Project[] = [
     description:
       "Trained an image classification model achieving ~90% accuracy to determine banana ripeness and integrated it into an application.",
     href: "https://github.com/BobbyT432/BananAI",
+    imageSrc: "/images/projects/bananaAI.png",
   },
   {
     title: "Prisoner of Time",
@@ -73,6 +81,7 @@ export const projects: Project[] = [
     description:
       "A game where players exist across past, present, and future timelines simultaneously, using time-switching mechanics to solve puzzles.",
     href: "/projects/prisoner-of-time",
+    imageSrc: "/images/projects/prisonerOfTime.png",
   },
   {
     title: "Game 1 of 20 - Pong",
@@ -80,6 +89,7 @@ export const projects: Project[] = [
     description:
       "Rebuilt the classic Pong game with custom UI, sound, and gameplay improvements while exploring physics and vector-based movement systems.",
     href: "https://github.com/kenji-adachi/Pong-Remake-Game-1",
+    imageSrc: "/images/projects/game1pong.png",
   },
   {
     title: "Node Graph Sketch Pad",
@@ -87,6 +97,7 @@ export const projects: Project[] = [
     description:
       "A tool for creating and manipulating node graphs with features like edge connections, node movement, and real-time graph data display.",
     href: "/projects/node-graph",
+    imageSrc: "/images/projects/graphnode.png",
   },
   {
     title: "Desk Weather Station",
@@ -95,5 +106,6 @@ export const projects: Project[] = [
       "Learning embedded system basics using an ESP32 and a sensor to gather temperature and humidity of a room and display it.",
     href: "https://github.com/kenji-adachi/desk-weather-station",
     featured: true,
+    imageSrc: "/images/projects/deskWeatherStation.jpeg",
   },
 ];
